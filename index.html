@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دليل Dalil</title>
+<meta name="description" content="دليل: سجل علني لسمعة تجار العملات الرقمية بنظام P2P في موريتانيا. Dalil : registre public de réputation des vendeurs P2P en Mauritanie.">
+<meta name="theme-color" content="#4B2D52">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700;800&family=Noto+Sans+Arabic:wght@400;600;700&family=Inter:wght@400;600;700;800&display=swap">
+<script>
+/* ======= الإعداد: ضع هنا بيانات مشروعك في Supabase ======= */
+window.DALIL_CONFIG = {
+  SUPABASE_URL: 'https://zteocdyrfnzoiplkcqdj.supabase.co',
+  SUPABASE_ANON_KEY: 'sb_publishable_zO8Oc621mPe7cISoMUsNvg_dMY7iISl'  // المفتاح العام فقط
+};
+</script>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F4EFF6,#120A16);--sf:light-dark(#FFFFFF,#1E1325);--sf2:light-dark(#F1E9F4,#2A1C33);--ink:light-dark(#1E1424,#F4EEF6);--mut:light-dark(#5E5066,#B5A5BD);--line:light-dark(#E2D7E7,#382841);--plum:light-dark(#5B3266,#C79BD6);--band:light-dark(#4B2D52,#3A2142);--gold:light-dark(#9A6500,#F2BE55);--ok:light-dark(#137A4B,#52CC8E);--okbg:light-dark(#DDF3E7,#163828);--bad:light-dark(#B42727,#FF7B7B);--badbg:light-dark(#FBE3E3,#3D1A1F);--warnbg:light-dark(#FFF1D6,#3A2C12)}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Noto Sans Arabic','Inter',Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3,.fig{font-family:'Noto Kufi Arabic','Inter',Tahoma,sans-serif;line-height:1.3;margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+a{color:var(--plum)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{display:flex;justify-content:center;min-height:100%;padding:0 16px}
+.app{width:100%;max-width:560px;display:flex;flex-direction:column;min-height:100%}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;color:inherit}
+.logo b{font-family:'Noto Kufi Arabic','Inter',sans-serif;font-size:22px;font-weight:800}
+.logo span{font:700 13px 'Inter',sans-serif;color:var(--mut)}
+.ctl{margin-inline-start:auto;display:flex;gap:6px}
+.ctl button{min-height:40px;border:1px solid var(--line);border-radius:10px;background:var(--sf);padding:4px 10px;font-size:14px;font-weight:700;cursor:pointer}
+main{flex:1;padding:14px 0 96px}
+.tabs{position:fixed;bottom:0;inset-inline:0;z-index:6;display:flex;justify-content:center;background:var(--sf);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+.tabs nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));width:100%;max-width:560px}
+.tabs a{padding:8px 2px 10px;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:13px;color:var(--mut);text-decoration:none;min-height:56px}
+.tabs svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8}
+.tabs a.on{color:var(--plum);font-weight:700}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--plum);outline-offset:2px}
+.sec{margin-bottom:24px}
+.sec>h2{font-size:19px;margin-bottom:10px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.sec>h2 small{font:13px 'Noto Sans Arabic','Inter',sans-serif;color:var(--mut)}
+.lead{color:var(--mut);margin:0 0 14px;font-size:15px}
+.board{background:var(--sf);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.bhead{background:var(--band);color:#F7F0F9;padding:18px;display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
+.bhead .fig{font-size:clamp(34px,9vw,46px);font-weight:800;line-height:1;font-family:'Inter',sans-serif}
+.bhead .fig small{font-size:17px;font-weight:700;color:#F2BE55}
+.bhead p{margin:0;font-size:14px;opacity:.88}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:14px;align-items:center;padding:12px 18px;border-top:1px solid var(--line);color:inherit;text-decoration:none}
+.rows .row:first-child{border-top:0}
+.nm{font-weight:700;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.sub{display:block;font-size:13px;color:var(--mut)}
+.px{font-family:'Inter',sans-serif;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:end}
+.px b{color:var(--gold);font-size:18px}
+.px span{display:block;font:12px 'Noto Sans Arabic','Inter',sans-serif;color:var(--mut)}
+.stale{opacity:.55}
+.badge{font-size:12px;font-weight:700;padding:2px 8px;border-radius:20px;white-space:nowrap}
+.b2{background:var(--okbg);color:var(--ok)}.b1{background:var(--sf2);color:var(--plum)}.b0{background:var(--sf2);color:var(--mut)}.bs{background:var(--warnbg);color:var(--gold)}.bb{background:var(--badbg);color:var(--bad)}
+.cards{display:grid;gap:12px}
+.card{background:var(--sf);border:1px solid var(--line);border-radius:16px;padding:16px}
+.tcard{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:12px;align-items:center;color:inherit;text-decoration:none}
+.av{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-family:'Noto Kufi Arabic','Inter',sans-serif;font-weight:800;font-size:20px;background:var(--sf2);color:var(--plum)}
+.av.v2{box-shadow:0 0 0 3px var(--ok)}.av.v1{box-shadow:0 0 0 3px var(--plum)}
+.stars{color:var(--gold);font-weight:700;white-space:nowrap;font-family:'Inter',sans-serif}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.chip{font-size:12px;border:1px solid var(--line);border-radius:20px;padding:1px 8px;color:var(--mut)}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.bar input,.bar select,.fld input,.fld select,.fld textarea{min-height:44px;border:1px solid var(--line);border-radius:12px;background:var(--sf);padding:8px 12px;font-size:16px;width:100%}
+.bar input{flex:1 1 200px;width:auto}
+.btn{min-height:44px;border-radius:12px;border:0;padding:8px 16px;font-weight:700;cursor:pointer;background:var(--plum);color:var(--bg);text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.btn.ghost{background:var(--sf2);color:var(--ink)}
+.btn.bad{background:var(--bad);color:var(--bg)}
+.btn.ok{background:var(--ok);color:var(--bg)}
+.btn.sm{min-height:36px;padding:4px 12px;font-size:14px}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.btns{display:flex;gap:8px;flex-wrap:wrap}
+.fld{display:grid;gap:4px;margin-bottom:12px}
+.fld label{font-weight:600;font-size:15px}
+.fld textarea{min-height:90px;resize:vertical}
+.checks{display:flex;gap:14px;flex-wrap:wrap}
+.checks label{display:flex;gap:6px;align-items:center;font-weight:400;min-height:44px}
+.checks input{width:22px;height:22px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tel{display:flex;gap:6px;direction:ltr}.tel span{display:grid;place-items:center;padding:0 12px;border-radius:12px;background:var(--sf2);font-weight:700}.tel input{flex:1}
+.hint{font-size:13px;color:var(--mut)}
+.prof{display:grid;grid-template-columns:72px minmax(0,1fr);gap:14px;align-items:center;margin-bottom:16px}
+.prof .av{width:72px;height:72px;font-size:28px}
+.prof h2{font-size:24px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:16px}
+.stat{background:var(--sf);border:1px solid var(--line);border-radius:14px;padding:10px;text-align:center}
+.stat .fig{font-size:22px;font-weight:800;font-family:'Inter',sans-serif}
+.stat span{font-size:13px;color:var(--mut)}
+.prog{height:8px;border-radius:8px;background:var(--sf2);overflow:hidden;margin:6px 0}
+.prog i{display:block;height:100%;background:var(--ok)}
+.alert{border-radius:14px;padding:12px 14px;margin-bottom:14px;font-size:15px}
+.alert.bad{background:var(--badbg);color:var(--bad)}
+.alert.warn{background:var(--warnbg);color:var(--gold)}
+.alert.ok{background:var(--okbg);color:var(--ok)}
+.rev{border-top:1px solid var(--line);padding:10px 0}
+.rev:first-child{border-top:0}
+.rev p{margin:2px 0 0;font-size:15px}
+.reply{margin-top:6px;padding:6px 10px;border-inline-start:3px solid var(--plum);background:var(--sf2);border-radius:8px;font-size:14px}
+.starpick{display:flex;gap:4px;direction:ltr;justify-content:flex-start}
+.starpick button{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--sf);font-size:22px;color:var(--mut);cursor:pointer}
+.starpick button.on{color:var(--gold);border-color:var(--gold)}
+.wl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px}
+.num{font-family:'Inter',sans-serif;font-weight:700;direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+.empty{text-align:center;color:var(--mut);padding:24px 8px}
+.loading{text-align:center;color:var(--mut);padding:40px 8px}
+.hero{background:var(--band);color:#F7F0F9;border-radius:22px;padding:28px 22px;margin-bottom:20px;display:grid;grid-template-columns:minmax(0,1fr) 110px;gap:16px;align-items:center}
+.hero h2{font-size:clamp(28px,8vw,42px);font-weight:800;line-height:1.15}
+.hero p{margin:8px 0 0;opacity:.9}
+.step{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:start;margin-bottom:10px}
+.step i{width:40px;height:40px;border-radius:50%;background:var(--sf2);color:var(--plum);display:grid;place-items:center;font:800 17px 'Inter',sans-serif;font-style:normal}
+.step b{display:block}
+.tabsin{display:flex;gap:6px;margin-bottom:14px;flex-wrap:wrap}
+.tabsin button{min-height:40px;border-radius:20px;border:1px solid var(--line);background:var(--sf);padding:4px 14px;cursor:pointer;font-weight:600}
+.tabsin button.on{background:var(--plum);color:var(--bg);border-color:var(--plum)}
+.modal{position:fixed;inset:0;z-index:10;background:rgb(10 5 12/.6);display:none;align-items:center;justify-content:center;padding:16px}
+.modal.on{display:flex}
+.share{background:var(--sf);border-radius:22px;max-width:360px;width:100%;overflow:hidden;text-align:center}
+.share .st{background:var(--band);color:#F7F0F9;padding:18px}
+.qr{background:#fff;width:212px;height:212px;margin:18px auto 8px;padding:16px;border-radius:14px;display:grid;place-items:center}
+.qr img,.qr canvas{width:180px!important;height:180px!important}
+.toast{position:fixed;bottom:84px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:12px;font-size:15px;z-index:11;max-width:calc(100% - 32px);opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+footer{text-align:center;font-size:13px;color:var(--mut);padding:8px 0 16px}
+</style>
+</head>
+<body>
+<div class="wrap"><div class="app">
+<header class="top">
+<a class="logo" href="#about"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M17 2 30 7v9c0 8-5.6 13.6-13 16C9.6 29.6 4 24 4 16V7z" fill="var(--plum)"/><path d="m11 17 4.2 4.2L23.5 12.8" stroke="var(--bg)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><b id="brand">دليل</b><span>Dalil</span></a>
+<div class="ctl"><button id="lang" aria-label="Langue">FR</button></div>
+</header>
+<main id="main"><p class="loading">…</p></main>
+<footer>© Dalil · kiffaa.com</footer>
+</div></div>
+<div class="tabs"><nav id="tabs"></nav></div>
+<div class="modal" id="modal"></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+{
+const CFG=window.DALIL_CONFIG||{};
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const digits=s=>String(s||'').replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/\D/g,'');
+const mrNum=raw=>{let q=digits(raw);if(/^\s*00/.test(raw))q=q.slice(2);if((/^\s*(\+|00)/.test(raw)||q.length>8)&&q.startsWith('222'))q=q.slice(3);return q};
+const tel=n=>`+222 ${String(n).replace(/(\d\d)(?=\d)/g,'$1 ')}`;
+let lang='ar';try{lang=localStorage.getItem('dl-lang')||'ar'}catch(_){}
+const PAY={bankily:{ar:'بنكيلي',fr:'Bankily'},sedad:{ar:'السداد',fr:'Sedad'},masrvi:{ar:'مصرفي',fr:'Masrvi'}};
+const L={
+ar:{home:'الرئيسية',traders:'التجار',warn:'التحذير',report:'بلاغ',me:'حسابي',lv:['غير موثّق','موثّق','موثوق'],held:'التوثيق معلّق',best:'أفضل سعر لشراء 1 USDT الآن',from:n=>`من ${n} تجار موثقين، محدّث خلال 24 ساعة`,sells:'يبيع لك',buys:'يشتري منك',stale:'غير محدّث',cur:'أوقية',nofee:'الأسعار يعلنها التجار. الصفقة تتم مباشرة بينك وبين التاجر، ودليل لا يستلم أي مبلغ.',top:'الأعلى ثقة',checkfirst:'قبل أن تحوّل لأي رقم غير موجود هنا، ابحث عنه في',warnlist:'قائمة التحذير',deals:'صفقة',norate:'بلا تقييم',notraders:'لا يوجد تجار ظاهرون بعد.',sorted:'مرتبون حسب الثقة ثم التقييم',search:'ابحث بالاسم أو المدينة',allpay:'كل طرق الدفع',none:'لا يوجد تاجر بهذا البحث.',heldmsg:'التوثيق معلّق: يوجد بلاغ قيد المراجعة ضد هذا التاجر. لا يعني ذلك أنه محتال، وله حق الرد خلال 72 ساعة.',dealsc:'صفقة مؤكدة',avg:'متوسط التقييم',sellp:'سعر البيع',road:'الطريق إلى «موثوق»',roadt:(d,a)=>`${d} من 20 تقييماً · المتوسط ${a} من 4.5 مطلوبة`,pays:'طرق الدفع',hours:'ساعات العمل',upd:'آخر تحديث للسعر',wa:'تواصل عبر واتساب',dealbtn:'سجّلت صفقة معه',share:'شارك الصفحة',revs:'التقييمات',norevs:'لا توجد تقييمات بعد.',now:'الآن',ago:h=>h<24?`قبل ${h} س`:`قبل ${Math.floor(h/24)} يوم`,notfound:'هذا التاجر غير ظاهر حالياً على المنصة.',amtq:'مبلغ الصفقة بالأوقية',save:'حفظ',cancel:'إلغاء',wtitle:'قائمة التحذير',wlead:'أرقام موريتانية ثبت استخدامها في احتيال بعد مراجعة الأدلة وحق الرد. تُنشر الوقائع فقط، دون أسماء أو صور.',wph:'اكتب الرقم قبل أن تحوّل',whit:'<b>تحذير:</b> هذا الرقم في قائمة التحذير. لا تحوّل له.',wmiss:'لا يوجد هذا الرقم في قائمة التحذير. هذا لا يعني أنه موثوق: فضّل التجار الموثقين.',wnone:'القائمة فارغة حالياً.',amount:'المبلغ',rtitle:'بلاغ احتيال',rlead:'لن يُنشر بلاغك قبل أن يراجعه مراجع ويُعطى صاحب الرقم 72 ساعة للرد. البلاغ الكيدي يوقف حساب صاحبه.',rnum:'رقم الهاتف المستخدم *',ramt:'المبلغ بالأوقية *',rdate:'تاريخ الصفقة *',rwhat:'ماذا حدث؟ *',rwph:'صف الوقائع فقط: متى حوّلت، وماذا حدث بعد ذلك',rev:'الأدلة: لقطات المحادثة وإيصال التحويل *',revh:'الأدلة يراها المراجعون فقط ولا تُنشر.',rsend:'إرسال البلاغ للمراجعة',needlogin:'سجّل الدخول أولاً.',login:'تسجيل الدخول',signup:'حساب جديد',email:'البريد الإلكتروني',pass:'كلمة السر (8 أحرف على الأقل)',go_in:'دخول',go_up:'إنشاء الحساب',logout:'خروج',checkmail:'أرسلنا رسالة تأكيد إلى بريدك. افتحها ثم سجّل الدخول.',mydeals:'صفقاتي',noitems:'لا شيء بعد.',st:{pending:'بانتظار تأكيد التاجر',confirmed:'مؤكدة',rejected:'رفضها التاجر'},unconf:'غير مؤكدة',rate:'قيّم',comment:'تعليق قصير (200 حرف)',publish:'نشر التقييم',rated:'قيّمتها',myreports:'بلاغاتي',rst:{open:'قيد المراجعة',fraud:'احتيال مثبت',dispute:'خلاف تجاري',fake:'رُفض كبلاغ كيدي'},beTrader:'سجّل كتاجر',beTraderT:'اعرض أسعارك على دليل. الظهور يتطلب التوثيق واشتراكاً شهرياً رمزياً.',tname:'الاسم الظاهر *',tcity:'المدينة',twa:'رقم واتساب *',thours:'ساعات العمل',tbuy:'سعر شرائك لـ USDT',tsell:'سعر بيعك لـ USDT',tpanel:'لوحة التاجر',tprof:'بياناتي وأسعاري',tstatus:'حالتي على المنصة',visible:'ظاهر على المنصة',hidden:'غير ظاهر بعد',needs:'للظهور تحتاج:',verif:'التوثيق',verifReq:'اطلب التوثيق',verifWait:'طلبك قيد الانتظار. سنتصل بك بمكالمة فيديو على واتساب.',verifOk:'موثّق',sub:'الاشتراك',subUntil:d=>`ساري حتى ${d}`,subNone:'لا يوجد اشتراك ساري',fee:f=>`${f} أوقية شهرياً`,payTo:'ادفع إلى أحد هذه الأرقام ثم ارفع صورة الإيصال:',months:'المدة',m:n=>n===1?'شهر':`${n} أشهر`,method:'طريقة الدفع',receipt:'صورة الإيصال *',subSend:'إرسال للتفعيل',subWait:'إيصالك قيد المراجعة.',incoming:'صفقات تنتظر تأكيدك',confirm:'أؤكد',reject:'لم تحدث',against:'بلاغات ضدي',replyPh:'ردك بالأدلة (400 حرف)',sendReply:'إرسال الرد',myrevs:'تقييماتي',replyRev:'رد',admin:'لوحة المراجعة',aV:'طلبات التوثيق',aVt:'اتصل بمكالمة فيديو على واتساب: طابق الوجه مع بطاقة التعريف، وتأكد أن رقم الدفع باسمه. لا تحفظ صورة البطاقة.',approve:'تم التحقق',decline:'رفض',aS:'اشتراكات تنتظر التفعيل',viewRec:'عرض الإيصال',activate:'تفعيل',aR:'البلاغات المفتوحة',evid:'الأدلة',left:h=>h>0?`${h} س للرد`:'انتهت مهلة الرد',fraud:'احتيال مثبت',dispute:'خلاف تجاري',fake:'بلاغ كيدي',theReply:'رد المتهم',aT:'كل التجار',grant:'منح شهر مجاني',until:'حتى',aSet:'الإعدادات',feeL:'الاشتراك الشهري (أوقية)',pnum:p=>`رقم ${p} لاستقبال الاشتراكات`,saved:'حُفظ',sent:'أُرسل',done:'تم',err:'حدث خطأ: ',badnum:'اكتب رقماً موريتانياً من 8 أرقام',copied:'نُسخ الرابط',copy:'نسخ الرابط',close:'إغلاق',shh:'ضع هذا الرابط في حالة واتساب ليرى عملاؤك توثيقك وتقييماتك.',ah:'دليل يرشدك إلى التاجر الصادق',ap:'سجل علني لسمعة تجار العملات الرقمية بنظام P2P في موريتانيا.',how:'كيف يعمل',s1:['ابحث عن تاجر موثّق','كل تاجر موثّق تحقّقنا من هويته ومن ملكيته لرقم الدفع.'],s2:['تعامل معه مباشرة','الصفقة بينكما عبر واتساب. دليل لا يستلم أي مبلغ ولا يتوسط في الدفع.'],s3:['قيّم وبلّغ','تقييمك يبني سمعته، والمحتال يدخل قائمة التحذير بعد إثبات الأدلة.'],start:'ابدأ الآن',rules:'قواعدنا',r:['لا نمسك أموالاً ولا نضمن الصفقات.','لا تقييم إلا بعد صفقة أكدها الطرفان.','لا يُنشر بلاغ قبل المراجعة وحق الرد.','لا ننشر صور الهويات ولا البيانات الحساسة.'],setup:'المنصة لم تُربط بقاعدة البيانات بعد. ضع SUPABASE_URL و SUPABASE_ANON_KEY في أعلى الملف.',cfgtrader:'أكمل بيانات التاجر'},
+fr:{home:'Accueil',traders:'Vendeurs',warn:'Alertes',report:'Signaler',me:'Compte',lv:['Non vérifié','Vérifié','Fiable'],held:'Vérification suspendue',best:'Meilleur prix pour 1 USDT maintenant',from:n=>`Parmi ${n} vendeurs vérifiés, à jour sous 24 h`,sells:'vous vend',buys:'vous achète',stale:'pas à jour',cur:'MRU',nofee:'Les prix sont affichés par les vendeurs. La transaction se fait directement entre vous : Dalil ne reçoit aucun argent.',top:'Les plus fiables',checkfirst:'Avant de payer un numéro absent d’ici, cherchez-le dans la',warnlist:'liste d’alerte',deals:'transactions',norate:'Sans avis',notraders:'Aucun vendeur affiché pour l’instant.',sorted:'classés par fiabilité puis par note',search:'Chercher un nom ou une ville',allpay:'Tous les paiements',none:'Aucun vendeur ne correspond.',heldmsg:'Vérification suspendue : un signalement est en cours d’examen. Cela ne prouve pas une fraude ; le vendeur a 72 h pour répondre.',dealsc:'transactions confirmées',avg:'note moyenne',sellp:'prix de vente',road:'Vers le niveau « Fiable »',roadt:(d,a)=>`${d} sur 20 avis · moyenne ${a} sur 4,5 requise`,pays:'Paiements',hours:'Horaires',upd:'prix mis à jour',wa:'Contacter sur WhatsApp',dealbtn:'J’ai fait une transaction',share:'Partager la page',revs:'Avis',norevs:'Pas encore d’avis.',now:'à l’instant',ago:h=>h<24?`il y a ${h} h`:`il y a ${Math.floor(h/24)} j`,notfound:'Ce vendeur n’est pas affiché actuellement.',amtq:'Montant en MRU',save:'Enregistrer',cancel:'Annuler',wtitle:'Liste d’alerte',wlead:'Numéros mauritaniens dont l’usage frauduleux a été prouvé après examen des preuves et droit de réponse. Seuls les faits sont publiés, sans nom ni photo.',wph:'Tapez le numéro avant de payer',whit:'<b>Attention :</b> ce numéro est sur la liste d’alerte. Ne payez pas.',wmiss:'Ce numéro n’est pas sur la liste d’alerte. Cela ne prouve pas qu’il est fiable : préférez les vendeurs vérifiés.',wnone:'La liste est vide pour l’instant.',amount:'Montant',rtitle:'Signaler une fraude',rlead:'Votre signalement n’est publié qu’après examen et 72 h de droit de réponse. Un faux signalement suspend le compte de son auteur.',rnum:'Numéro de téléphone utilisé *',ramt:'Montant en MRU *',rdate:'Date de la transaction *',rwhat:'Que s’est-il passé ? *',rwph:'Décrivez seulement les faits : quand vous avez payé, et ce qui a suivi',rev:'Preuves : captures et reçu *',revh:'Les preuves ne sont vues que par les modérateurs.',rsend:'Envoyer pour examen',needlogin:'Connectez-vous d’abord.',login:'Connexion',signup:'Nouveau compte',email:'E-mail',pass:'Mot de passe (8 caractères min.)',go_in:'Se connecter',go_up:'Créer le compte',logout:'Déconnexion',checkmail:'Un e-mail de confirmation vous a été envoyé. Ouvrez-le puis connectez-vous.',mydeals:'Mes transactions',noitems:'Rien pour l’instant.',st:{pending:'en attente du vendeur',confirmed:'confirmée',rejected:'refusée par le vendeur'},unconf:'non confirmée',rate:'Noter',comment:'Court commentaire (200 car.)',publish:'Publier l’avis',rated:'notée',myreports:'Mes signalements',rst:{open:'en examen',fraud:'fraude prouvée',dispute:'litige commercial',fake:'rejeté (faux)'},beTrader:'Devenir vendeur',beTraderT:'Affichez vos prix sur Dalil. L’affichage exige la vérification et un petit abonnement mensuel.',tname:'Nom affiché *',tcity:'Ville',twa:'Numéro WhatsApp *',thours:'Horaires',tbuy:'Votre prix d’achat USDT',tsell:'Votre prix de vente USDT',tpanel:'Espace vendeur',tprof:'Mes infos et mes prix',tstatus:'Mon statut',visible:'Affiché sur Dalil',hidden:'Pas encore affiché',needs:'Pour être affiché :',verif:'Vérification',verifReq:'Demander la vérification',verifWait:'Demande en attente. Nous vous appellerons en vidéo sur WhatsApp.',verifOk:'Vérifié',sub:'Abonnement',subUntil:d=>`valable jusqu’au ${d}`,subNone:'Aucun abonnement en cours',fee:f=>`${f} MRU par mois`,payTo:'Payez à l’un de ces numéros puis envoyez la photo du reçu :',months:'Durée',m:n=>`${n} mois`,method:'Moyen de paiement',receipt:'Photo du reçu *',subSend:'Envoyer pour activation',subWait:'Reçu en cours de vérification.',incoming:'Transactions à confirmer',confirm:'Je confirme',reject:'Pas eu lieu',against:'Signalements contre moi',replyPh:'Votre réponse avec preuves (400 car.)',sendReply:'Envoyer',myrevs:'Mes avis',replyRev:'Répondre',admin:'Modération',aV:'Demandes de vérification',aVt:'Appel vidéo WhatsApp : comparez le visage à la carte d’identité et vérifiez que le numéro de paiement est à son nom. Ne gardez pas la photo.',approve:'Vérifié',decline:'Refuser',aS:'Abonnements à activer',viewRec:'Voir le reçu',activate:'Activer',aR:'Signalements ouverts',evid:'Preuves',left:h=>h>0?`${h} h pour répondre`:'délai écoulé',fraud:'Fraude prouvée',dispute:'Litige',fake:'Faux signalement',theReply:'Réponse de l’accusé',aT:'Tous les vendeurs',grant:'Offrir un mois',until:'jusqu’au',aSet:'Paramètres',feeL:'Abonnement mensuel (MRU)',pnum:p=>`Numéro ${p} pour les abonnements`,saved:'Enregistré',sent:'Envoyé',done:'Fait',err:'Erreur : ',badnum:'Numéro mauritanien à 8 chiffres',copied:'Lien copié',copy:'Copier le lien',close:'Fermer',shh:'Mettez ce lien dans votre statut WhatsApp pour montrer votre vérification et vos avis.',ah:'Dalil vous guide vers le vendeur honnête',ap:'Le registre public de réputation des vendeurs de cryptomonnaie en P2P en Mauritanie.',how:'Comment ça marche',s1:['Trouvez un vendeur vérifié','Chaque vendeur vérifié a prouvé son identité et la propriété de son numéro de paiement.'],s2:['Traitez directement avec lui','La transaction se fait entre vous sur WhatsApp. Dalil ne touche jamais l’argent.'],s3:['Notez et signalez','Votre avis construit sa réputation ; un fraudeur entre dans la liste d’alerte après preuves.'],start:'Commencer',rules:'Nos règles',r:['Nous ne gardons pas d’argent et ne garantissons aucune transaction.','Pas d’avis sans transaction confirmée par les deux parties.','Aucun signalement publié avant examen et droit de réponse.','Aucune pièce d’identité ni donnée sensible publiée.'],setup:'La plateforme n’est pas encore reliée à la base de données. Renseignez SUPABASE_URL et SUPABASE_ANON_KEY en haut du fichier.',cfgtrader:'Complétez vos infos vendeur'}
+};
+const t=k=>L[lang][k];
+const sb=(CFG.SUPABASE_URL&&CFG.SUPABASE_ANON_KEY&&window.supabase)?window.supabase.createClient(CFG.SUPABASE_URL,CFG.SUPABASE_ANON_KEY):null;
+const S={user:null,role:'user',traders:[],tradersAt:0,settings:null,meTab:'buyer',star:{}};
+const nf=(v,d=1)=>Number(v).toLocaleString(lang==='fr'?'fr-FR':'en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const money=v=>`${Number(v).toLocaleString(lang==='fr'?'fr-FR':'en-US')} ${t('cur')}`;
+const hoursSince=ts=>ts?Math.max(0,Math.floor((Date.now()-new Date(ts))/36e5)):9999;
+const ago=ts=>{const h=hoursSince(ts);return h<1?t('now'):t('ago')(h)};
+const day=d=>d?new Date(d).toLocaleDateString(lang==='fr'?'fr-FR':'ar-u-nu-latn',{year:'numeric',month:'short',day:'numeric'}):'';
+const badge=x=>x.held?`<span class="badge bs">${t('held')}</span>`:`<span class="badge b${x.level}">${'✓'.repeat(x.level)} ${t('lv')[x.level]}</span>`;
+const payl=a=>(a||[]).map(p=>PAY[p]?PAY[p][lang]:p);
+const toast=m=>{const e=$('#toast');e.textContent=m;e.classList.add('on');clearTimeout(toast.k);toast.k=setTimeout(()=>e.classList.remove('on'),3000)};
+const emsg=e=>e&&(e.message||e.details||e.hint||e.error_description)||(typeof e==='string'?e:JSON.stringify(e));
+const fail=e=>{console.error(e);toast(t('err')+emsg(e))};
+const q=async p=>{const r=await p;if(r.error)throw r.error;return r.data};
+const first=s=>esc(String(s||'?').trim()[0]||'?');
+async function loadTraders(force){
+if(!force&&Date.now()-S.tradersAt<30000)return S.traders;
+S.traders=await q(sb.from('public_traders').select('*'));S.tradersAt=Date.now();return S.traders;
+}
+async function loadSettings(){if(!S.settings)S.settings=await q(sb.from('settings').select('*').eq('id',1).single());return S.settings}
+const tcard=x=>`<a class="card tcard" href="#t-${x.id}"><span class="av v${x.held?0:x.level}">${first(x.name)}</span><span><span class="nm">${esc(x.name)} ${badge(x)}</span><span class="sub">${esc(x.city||'')} · ${x.n_deals} ${t('deals')}</span><span class="chips">${payl(x.pay).map(p=>`<span class="chip">${esc(p)}</span>`).join('')}</span></span><span style="text-align:end">${x.n_reviews?`<span class="stars">${nf(x.avg_stars)} ★</span>`:`<span class="hint">${t('norate')}</span>`}${x.sell?`<span class="px" style="display:block"><b>${nf(x.sell)}</b></span>`:''}</span></a>`;
+const rank=x=>x.held?-1:x.level;
+const V={
+async about(){
+return `<section class="hero"><div><h2>${t('ah')}</h2><p>${t('ap')}</p><div class="btns" style="margin-top:16px"><a class="btn" href="#home" style="background:#F2BE55;color:#2A1A30">${t('start')}</a></div></div><svg viewBox="0 0 120 140" width="110" aria-hidden="true"><path d="M60 6 110 26v36c0 34-22 58-50 72C32 120 10 96 10 62V26z" fill="#6B3F75"/><path d="M60 18 98 33v29c0 27-17 47-38 58-21-11-38-31-38-58V33z" fill="#C79BD6" opacity=".35"/><path d="m38 70 16 16 30-32" stroke="#F2BE55" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></section>
+<section class="sec"><h2>${t('how')}</h2><div class="card">${['s1','s2','s3'].map((k,i)=>`<div class="step"><i>${i+1}</i><span><b>${t(k)[0]}</b><span class="hint">${t(k)[1]}</span></span></div>`).join('')}</div></section>
+<section class="sec"><h2>${t('rules')}</h2><div class="card"><ul style="margin:0;padding-inline-start:20px">${t('r').map(r=>`<li>${r}</li>`).join('')}</ul></div></section>`},
+async home(){
+const all=await loadTraders();
+const live=all.filter(x=>x.sell);
+const fresh=live.filter(x=>hoursSince(x.price_at)<=24&&!x.held);
+const best=fresh.length?Math.min(...fresh.map(x=>+x.sell)):0;
+const old=x=>hoursSince(x.price_at)>24||x.held;
+const rows=[...live].sort((a,b)=>(old(a)-old(b))||a.sell-b.sell);
+return `<section class="sec"><div class="board"><div class="bhead"><div><p>${t('best')}</p><span class="fig">${fresh.length?nf(best):'—'} <small>${t('cur')}</small></span></div><p>${t('from')(fresh.length)}</p></div><div class="rows">
+${rows.map(x=>`<a class="row ${old(x)?'stale':''}" href="#t-${x.id}"><span><span class="nm">${esc(x.name)} ${badge(x)}</span><span class="sub">${payl(x.pay).map(esc).join(' · ')} · ${hoursSince(x.price_at)>24?t('stale')+', ':''}${ago(x.price_at)}</span></span><span class="px"><b>${nf(x.sell)}</b><span>${t('sells')}</span></span><span class="px">${x.buy?nf(x.buy):'—'}<span>${t('buys')}</span></span></a>`).join('')||`<p class="empty">${t('notraders')}</p>`}</div></div>
+<p class="hint" style="margin-top:8px">${t('nofee')}</p></section>
+${all.some(x=>x.level===2)?`<section class="sec"><h2>${t('top')}</h2><div class="cards">${all.filter(x=>x.level===2).map(tcard).join('')}</div></section>`:''}
+<div class="alert warn">${t('checkfirst')} <a class="btn ghost sm" href="#warn">${t('warnlist')}</a></div>`},
+async traders(){
+await loadTraders();
+return `<section class="sec"><h2>${t('traders')} <small>${t('sorted')}</small></h2>
+<div class="bar"><input id="q" type="search" placeholder="${t('search')}" aria-label="${t('search')}"><select id="p" aria-label="${t('pays')}"><option value="">${t('allpay')}</option>${Object.keys(PAY).map(x=>`<option value="${x}">${PAY[x][lang]}</option>`).join('')}</select></div>
+<div class="cards" id="res">${tlist()}</div></section>`},
+async trader(id){
+const x=(await loadTraders(true)).find(y=>y.id===id);
+if(!x)return `<p class="empty">${t('notfound')}</p>`;
+const revs=await q(sb.from('public_reviews').select('*').eq('trader',id).order('created_at',{ascending:false}).limit(30));
+const road=x.level===1?`<div class="card" style="margin-bottom:16px"><b>${t('road')}</b><div class="prog"><i style="width:${Math.min(100,x.n_reviews/20*100)}%"></i></div><span class="hint">${t('roadt')(x.n_reviews,x.n_reviews?nf(x.avg_stars):'—')}</span></div>`:'';
+const mine=S.user&&S.user.id===x.id;
+return `${x.held?`<div class="alert bad">${t('heldmsg')}</div>`:''}
+<div class="prof"><span class="av v${x.held?0:x.level}">${first(x.name)}</span><div><h2>${esc(x.name)}</h2><div class="chips">${badge(x)}${x.city?`<span class="chip">${esc(x.city)}</span>`:''}</div></div></div>
+<div class="stats"><div class="stat"><div class="fig">${x.n_deals}</div><span>${t('dealsc')}</span></div><div class="stat"><div class="fig stars">${x.n_reviews?nf(x.avg_stars):'—'}</div><span>${t('avg')}</span></div><div class="stat"><div class="fig" style="color:var(--gold)">${x.sell?nf(x.sell):'—'}</div><span>${t('sellp')}</span></div></div>
+${road}
+<div class="card" style="margin-bottom:16px"><div class="hint">${t('pays')}</div><div class="chips">${payl(x.pay).map(p=>`<span class="chip">${esc(p)}</span>`).join('')}</div><div class="hint" style="margin-top:8px">${x.hours?t('hours')+': '+esc(x.hours)+' · ':''}${t('upd')} ${ago(x.price_at)}</div>
+<div class="btns" style="margin-top:12px"><a class="btn" href="https://wa.me/222${esc(x.whatsapp)}" target="_blank" rel="noopener">${t('wa')}</a>${mine?'':`<button class="btn ghost" data-deal="${x.id}">${t('dealbtn')}</button>`}<button class="btn ghost" data-share="${x.id}">${t('share')}</button></div>
+<div id="dealform"></div></div>
+<section class="sec"><h2>${t('revs')}</h2><div class="card">${revs.map(r=>`<div class="rev"><span class="stars">${'★'.repeat(r.stars)}</span> <span class="hint">${ago(r.created_at)}</span>${r.comment?`<p>${esc(r.comment)}</p>`:''}${r.reply?`<div class="reply">${esc(r.reply)}</div>`:''}</div>`).join('')||`<p class="empty">${t('norevs')}</p>`}</div></section>`},
+async warn(){
+S.warnings=await q(sb.from('warnings').select('number,amount,deal_date,facts,created_at').order('created_at',{ascending:false}).limit(300));
+return `<section class="sec"><h2>${t('wtitle')}</h2><p class="lead">${t('wlead')}</p>
+<div class="bar"><input id="wq" inputmode="tel" placeholder="${t('wph')}" aria-label="${t('wph')}"></div><div id="res">${wlist('')}</div></section>`},
+async report(){
+if(!S.user)return needLogin();
+const today=new Date();const td=`${today.getFullYear()}-${String(today.getMonth()+1).padStart(2,'0')}-${String(today.getDate()).padStart(2,'0')}`;
+return `<section class="sec"><h2>${t('rtitle')}</h2><p class="lead">${t('rlead')}</p>
+<form id="rf" class="card"><div class="fld"><label for="rnum">${t('rnum')}</label><div class="tel"><span>+222</span><input id="rnum" inputmode="tel" required placeholder="XX XX XX XX"></div></div>
+<div class="two"><div class="fld"><label for="ramt">${t('ramt')}</label><input id="ramt" type="number" min="1" required></div><div class="fld"><label for="rdate">${t('rdate')}</label><input id="rdate" type="date" max="${td}" required></div></div>
+<div class="fld"><label for="rfacts">${t('rwhat')}</label><textarea id="rfacts" required minlength="10" maxlength="400" placeholder="${t('rwph')}"></textarea></div>
+<div class="fld"><label for="revf">${t('rev')}</label><input id="revf" type="file" accept="image/*" multiple required><span class="hint">${t('revh')}</span></div>
+<button class="btn" type="submit">${t('rsend')}</button></form></section>`},
+async me(){
+if(!S.user)return authForm();
+const uid=S.user.id;
+const tr=await q(sb.from('traders').select('*').eq('id',uid).maybeSingle());
+const tabs=[['buyer',t('mydeals')],['trader',tr?t('tpanel'):t('beTrader')]];if(S.role==='admin')tabs.push(['admin',t('admin')]);
+if(!tabs.some(x=>x[0]===S.meTab))S.meTab='buyer';
+const head=`<div class="tabsin">${tabs.map(([k,l])=>`<button data-metab="${k}" class="${S.meTab===k?'on':''}">${l}</button>`).join('')}<button data-logout style="margin-inline-start:auto">${t('logout')}</button></div><p class="hint" style="margin:-6px 0 12px">${esc(S.user.email)}</p>`;
+if(S.meTab==='trader')return head+await traderPanel(tr);
+if(S.meTab==='admin')return head+await adminPanel();
+return head+await buyerPanel();
+}
+};
+function needLogin(){return `<div class="alert warn">${t('needlogin')}</div>`+authForm()}
+function authForm(){return `<section class="sec"><div class="card"><div class="tabsin"><button data-auth="in" class="${S.authMode!=='up'?'on':''}">${t('login')}</button><button data-auth="up" class="${S.authMode==='up'?'on':''}">${t('signup')}</button></div>
+<form id="af"><div class="fld"><label for="ae">${t('email')}</label><input id="ae" type="email" autocomplete="email" required dir="ltr"></div><div class="fld"><label for="ap">${t('pass')}</label><input id="ap" type="password" minlength="8" autocomplete="${S.authMode==='up'?'new-password':'current-password'}" required dir="ltr"></div><button class="btn" type="submit">${S.authMode==='up'?t('go_up'):t('go_in')}</button></form></div></section>`}
+async function buyerPanel(){
+const uid=S.user.id;
+const [ds,rv,rp]=await Promise.all([q(sb.from('deals').select('*').eq('buyer',uid).order('created_at',{ascending:false}).limit(50)),q(sb.from('reviews').select('deal').eq('author',uid)),q(sb.from('reports').select('number,status,created_at').eq('author',uid).order('created_at',{ascending:false}))]);
+const all=await loadTraders();const nm=id=>{const x=all.find(y=>y.id===id);return x?esc(x.name):'—'};
+const rated=new Set(rv.map(r=>r.deal));
+return `<section class="sec"><h2>${t('mydeals')}</h2><div class="cards">${ds.map(d=>{const late=d.status==='pending'&&hoursSince(d.created_at)>48;return `<div class="card"><div class="wl"><b>${nm(d.trader)}</b><span class="badge ${d.status==='confirmed'?'b2':d.status==='rejected'?'bb':'bs'}">${late?t('unconf'):t('st')[d.status]}</span></div><span class="hint">${money(d.amount)} · ${day(d.created_at)}</span>${d.status==='confirmed'?(rated.has(d.id)?`<p class="hint" style="margin:6px 0 0">✓ ${t('rated')}</p>`:rateForm(d)):''}</div>`}).join('')||`<p class="empty">${t('noitems')}</p>`}</div></section>
+<section class="sec"><h2>${t('myreports')}</h2><div class="cards">${rp.map(r=>`<div class="card wl"><span class="num">${tel(r.number)}</span><span class="badge b0">${t('rst')[r.status]}</span></div>`).join('')||`<p class="empty">${t('noitems')}</p>`}</div></section>`}
+function rateForm(d){const s=S.star[d.id]||0;return `<div style="margin-top:10px"><div class="starpick">${[1,2,3,4,5].map(i=>`<button type="button" class="${i<=s?'on':''}" data-star="${d.id}" data-n="${i}" aria-label="${i}">★</button>`).join('')}</div><div class="fld" style="margin-top:8px"><input id="cm${d.id}" maxlength="200" placeholder="${t('comment')}"></div><button class="btn sm" data-rate="${d.id}" data-tr="${d.trader}" ${s?'':'disabled'}>${t('publish')}</button></div>`}
+async function traderPanel(tr){
+const st=await loadSettings();
+if(!tr)return `<section class="sec"><h2>${t('beTrader')}</h2><p class="lead">${t('beTraderT')} ${t('fee')(nf(st.fee_month,0))}.</p>${traderForm({})}</section>`;
+const uid=S.user.id;
+const [ver,subs,inc,rep,revs]=await Promise.all([q(sb.from('verifications').select('*').eq('trader',uid).order('created_at',{ascending:false}).limit(1)),q(sb.from('subscriptions').select('*').eq('trader',uid).order('created_at',{ascending:false}).limit(3)),q(sb.from('deals').select('*').eq('trader',uid).eq('status','pending').order('created_at',{ascending:false})),q(sb.from('reports').select('*').eq('trader',uid).order('created_at',{ascending:false})),q(sb.from('reviews').select('*').eq('trader',uid).order('created_at',{ascending:false}).limit(20))]);
+const paid=tr.paid_until&&new Date(tr.paid_until+'T23:59:59')>=new Date();
+const visible=tr.level>=1&&paid;
+const pendSub=subs.find(s=>s.status==='pending');
+const nums=[['bankily',st.pay_bankily],['sedad',st.pay_sedad],['masrvi',st.pay_masrvi]].filter(x=>x[1]);
+return `<section class="sec"><h2>${t('tstatus')}</h2><div class="card"><p style="margin:0 0 10px"><span class="badge ${visible?'b2':'bs'}">${visible?t('visible'):t('hidden')}</span> ${visible?`<a href="#t-${uid}">${t('share')}</a>`:''}</p>
+<div class="wl" style="margin-bottom:10px"><b>${t('verif')}</b><span>${tr.level>=1?`<span class="badge b1">✓ ${t('verifOk')}</span>`:ver[0]&&ver[0].status==='pending'?`<span class="badge bs">${t('verifWait')}</span>`:`<button class="btn sm" data-verif>${t('verifReq')}</button>`}</span></div>
+<div class="wl"><b>${t('sub')}</b><span class="badge ${paid?'b2':'b0'}">${paid?t('subUntil')(day(tr.paid_until)):t('subNone')}</span></div>
+${pendSub?`<p class="hint">${t('subWait')}</p>`:`<form id="sf" style="margin-top:12px"><p class="hint" style="margin:0 0 8px">${t('fee')(nf(st.fee_month,0))}. ${nums.length?t('payTo'):''}</p>${nums.map(([k,v])=>`<div class="wl"><span>${PAY[k][lang]}</span><span class="num">${tel(v)}</span></div>`).join('')}
+<div class="two" style="margin-top:10px"><div class="fld"><label for="sm">${t('months')}</label><select id="sm">${[1,3,6,12].map(m=>`<option value="${m}">${t('m')(m)} · ${nf(m*st.fee_month,0)} ${t('cur')}</option>`).join('')}</select></div><div class="fld"><label for="sme">${t('method')}</label><select id="sme">${Object.keys(PAY).map(k=>`<option value="${k}">${PAY[k][lang]}</option>`).join('')}</select></div></div>
+<div class="fld"><label for="srec">${t('receipt')}</label><input id="srec" type="file" accept="image/*" required></div><button class="btn" type="submit">${t('subSend')}</button></form>`}</div></section>
+${inc.length?`<section class="sec"><h2>${t('incoming')}</h2><div class="cards">${inc.map(d=>`<div class="card"><div class="wl"><b>${money(d.amount)}</b><span class="hint">${day(d.created_at)}</span></div><div class="btns" style="margin-top:8px"><button class="btn ok sm" data-dst="${d.id}" data-v="confirmed">${t('confirm')}</button><button class="btn ghost sm" data-dst="${d.id}" data-v="rejected">${t('reject')}</button></div></div>`).join('')}</div></section>`:''}
+${rep.length?`<section class="sec"><h2>${t('against')}</h2><div class="cards">${rep.map(r=>`<div class="card"><div class="wl"><span class="badge ${r.status==='open'?'bs':'b0'}">${t('rst')[r.status]}</span><span class="hint">${r.status==='open'?t('left')(Math.ceil((new Date(r.deadline)-Date.now())/36e5)):''}</span></div><p style="margin:6px 0">${esc(r.facts)}</p><span class="hint">${money(r.amount)} · ${day(r.deal_date)}</span>${r.status==='open'?`<div class="fld" style="margin-top:8px"><textarea id="rr${r.id}" maxlength="400" placeholder="${t('replyPh')}">${esc(r.reply||'')}</textarea></div><button class="btn sm" data-rreply="${r.id}">${t('sendReply')}</button>`:r.reply?`<div class="reply">${esc(r.reply)}</div>`:''}</div>`).join('')}</div></section>`:''}
+<section class="sec"><h2>${t('tprof')}</h2>${traderForm(tr)}</section>
+${revs.length?`<section class="sec"><h2>${t('myrevs')}</h2><div class="card">${revs.map(r=>`<div class="rev"><span class="stars">${'★'.repeat(r.stars)}</span> <span class="hint">${ago(r.created_at)}</span>${r.comment?`<p>${esc(r.comment)}</p>`:''}${r.reply?`<div class="reply">${esc(r.reply)}</div>`:`<div class="bar" style="margin:6px 0 0"><input id="rv${r.id}" maxlength="200" placeholder="${t('replyRev')}"><button class="btn sm" data-rvreply="${r.id}">${t('replyRev')}</button></div>`}</div>`).join('')}</div></section>`:''}`}
+function traderForm(x){return `<form id="tf" class="card"><div class="fld"><label for="tn">${t('tname')}</label><input id="tn" required minlength="2" maxlength="40" value="${esc(x.name||'')}"></div>
+<div class="two"><div class="fld"><label for="tc">${t('tcity')}</label><input id="tc" maxlength="40" value="${esc(x.city||'')}"></div><div class="fld"><label for="th">${t('thours')}</label><input id="th" maxlength="40" value="${esc(x.hours||'')}" placeholder="8:00 – 23:00"></div></div>
+<div class="fld"><label for="tw">${t('twa')}</label><div class="tel"><span>+222</span><input id="tw" inputmode="tel" required value="${esc(x.whatsapp||'')}" placeholder="XX XX XX XX"></div></div>
+<div class="fld"><label>${t('pays')}</label><div class="checks">${Object.keys(PAY).map(k=>`<label><input type="checkbox" name="tp" value="${k}" ${(x.pay||[]).includes(k)?'checked':''}> ${PAY[k][lang]}</label>`).join('')}</div></div>
+<div class="two"><div class="fld"><label for="tb">${t('tbuy')}</label><input id="tb" type="number" step="0.01" min="0" value="${x.buy??''}"></div><div class="fld"><label for="ts">${t('tsell')}</label><input id="ts" type="number" step="0.01" min="0" value="${x.sell??''}"></div></div>
+<button class="btn" type="submit">${t('save')}</button></form>`}
+async function adminPanel(){
+const st=await loadSettings();
+const [vs,ss,rs,ts]=await Promise.all([q(sb.from('verifications').select('*,traders(name,whatsapp,city)').eq('status','pending').order('created_at')),q(sb.from('subscriptions').select('*,traders(name,whatsapp)').eq('status','pending').order('created_at')),q(sb.from('reports').select('*,traders(name)').eq('status','open').order('created_at')),q(sb.from('traders').select('id,name,whatsapp,level,paid_until').order('created_at',{ascending:false}).limit(200))]);
+return `<section class="sec"><h2>${t('aV')} <small>${vs.length}</small></h2><p class="lead">${t('aVt')}</p><div class="cards">${vs.map(v=>`<div class="card"><b>${esc(v.traders?.name)}</b> <span class="hint">${esc(v.traders?.city||'')}</span><div class="wl" style="margin:6px 0"><a class="num" href="https://wa.me/222${esc(v.traders?.whatsapp)}" target="_blank" rel="noopener">${tel(v.traders?.whatsapp||'')}</a><span class="hint">${day(v.created_at)}</span></div><div class="btns"><button class="btn ok sm" data-av="${v.id}" data-v="approved">${t('approve')}</button><button class="btn ghost sm" data-av="${v.id}" data-v="rejected">${t('decline')}</button></div></div>`).join('')||`<p class="empty">${t('noitems')}</p>`}</div></section>
+<section class="sec"><h2>${t('aS')} <small>${ss.length}</small></h2><div class="cards">${ss.map(s=>`<div class="card"><div class="wl"><b>${esc(s.traders?.name)}</b><span class="num">${money(s.amount)}</span></div><span class="hint">${t('m')(s.months)} · ${PAY[s.method][lang]} · ${day(s.created_at)}</span><div class="btns" style="margin-top:8px">${s.receipt?`<button class="btn ghost sm" data-file="receipts" data-path="${esc(s.receipt)}">${t('viewRec')}</button>`:''}<button class="btn ok sm" data-as="${s.id}" data-v="active">${t('activate')}</button><button class="btn ghost sm" data-as="${s.id}" data-v="rejected">${t('decline')}</button></div></div>`).join('')||`<p class="empty">${t('noitems')}</p>`}</div></section>
+<section class="sec"><h2>${t('aR')} <small>${rs.length}</small></h2><div class="cards">${rs.map(r=>`<div class="card"><div class="wl"><span class="num">${tel(r.number)}</span><span class="badge bs">${t('left')(Math.ceil((new Date(r.deadline)-Date.now())/36e5))}</span></div><p style="margin:6px 0">${esc(r.facts)}</p><span class="hint">${money(r.amount)} · ${day(r.deal_date)}${r.traders?' · '+esc(r.traders.name):''}</span>${r.reply?`<div class="reply"><b>${t('theReply')}:</b> ${esc(r.reply)}</div>`:''}<div class="btns" style="margin-top:8px">${(r.evidence||[]).map((p,i)=>`<button class="btn ghost sm" data-file="evidence" data-path="${esc(p)}">${t('evid')} ${i+1}</button>`).join('')}</div><div class="btns" style="margin-top:8px"><button class="btn bad sm" data-ar="${r.id}" data-v="fraud">${t('fraud')}</button><button class="btn ghost sm" data-ar="${r.id}" data-v="dispute">${t('dispute')}</button><button class="btn ghost sm" data-ar="${r.id}" data-v="fake">${t('fake')}</button></div></div>`).join('')||`<p class="empty">${t('noitems')}</p>`}</div></section>
+<section class="sec"><h2>${t('aT')} <small>${ts.length}</small></h2><div class="card">${ts.map(x=>`<div class="rev wl"><span><b>${esc(x.name)}</b> <span class="badge b${x.level}">${t('lv')[x.level]}</span><span class="sub"><span class="num">${tel(x.whatsapp)}</span> · ${x.paid_until?t('until')+' '+day(x.paid_until):t('subNone')}</span></span><button class="btn ghost sm" data-grant="${x.id}" data-pu="${x.paid_until||''}">${t('grant')}</button></div>`).join('')||`<p class="empty">${t('noitems')}</p>`}</div></section>
+<section class="sec"><h2>${t('aSet')}</h2><form id="stf" class="card"><div class="fld"><label for="sfee">${t('feeL')}</label><input id="sfee" type="number" min="0" required value="${esc(st.fee_month)}"></div>${Object.keys(PAY).map(k=>`<div class="fld"><label for="sp${k}">${t('pnum')(PAY[k][lang])}</label><div class="tel"><span>+222</span><input id="sp${k}" inputmode="tel" value="${esc(st['pay_'+k]||'')}"></div></div>`).join('')}<button class="btn" type="submit">${t('save')}</button></form></section>`}
+function tlist(){
+const qv=(($('#q')||{}).value||'').toLowerCase(),p=($('#p')||{}).value||'';
+const list=S.traders.filter(x=>(!qv||(x.name+' '+(x.city||'')).toLowerCase().includes(qv))&&(!p||(x.pay||[]).includes(p))).sort((a,b)=>rank(b)-rank(a)||(b.avg_stars||0)-(a.avg_stars||0));
+return list.map(tcard).join('')||`<p class="empty">${t('none')}</p>`;
+}
+function wlist(raw){
+const n=mrNum(raw);const W=S.warnings||[];
+const hit=n.length>=4?W.filter(w=>w.number.includes(n)):null;
+return (hit===null?'':hit.length?`<div class="alert bad">${t('whit')}</div>`:`<div class="alert ok">${t('wmiss')}</div>`)+`<div class="cards">${(hit||W).map(w=>`<div class="card wl"><span class="num">${tel(w.number)}</span><span class="hint">${day(w.created_at)}</span><span style="grid-column:1/-1">${esc(w.facts)}</span><span class="hint">${w.amount?t('amount')+' '+money(w.amount):''}</span></div>`).join('')||`<p class="empty">${t('wnone')}</p>`}</div>`;
+}
+const TABS=[['home','M3 11 12 4l9 7v9h-6v-6H9v6H3z'],['traders','M8 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8m-6 10c0-4 3-6 6-6s6 2 6 6m2-10a3 3 0 1 0 0-6m2 16c0-3-1-5-3-6'],['warn','M12 3 2 20h20zM12 10v4m0 3v.5'],['report','M5 21V4h11l-2 4 2 4H5'],['me','M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8m-8 9c0-4 4-6 8-6s8 2 8 6']];
+let seq=0;
+async function render(){
+const H=document.documentElement;H.lang=lang;H.dir=lang==='ar'?'rtl':'ltr';
+document.title=lang==='ar'?'دليل Dalil':'Dalil';
+$('#brand').textContent=lang==='ar'?'دليل':'Dalil';$('#lang').textContent=lang==='ar'?'FR':'ع';
+const h=location.hash.slice(1)||'home';
+const [v,id]=h.startsWith('t-')?['trader',h.slice(2)]:[V[h]?h:'home',null];
+$('#tabs').innerHTML=TABS.map(([k,d])=>`<a href="#${k}" class="${(v===k||v==='trader'&&k==='traders')?'on':''}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}" stroke-linecap="round" stroke-linejoin="round"/></svg>${t(k)}</a>`).join('');
+if(!sb){$('#main').innerHTML=`<div class="alert bad">${t('setup')}</div>`+await V.about();return}
+const my=++seq;$('#main').innerHTML='<p class="loading">…</p>';
+try{const html=await V[v](id);if(my===seq)$('#main').innerHTML=html}catch(e){if(my===seq)$('#main').innerHTML=`<div class="alert bad">${t('err')}${esc(emsg(e))}</div>`}
+}
+async function upload(bucket,file){
+const ext=(file.name.split('.').pop()||'jpg').toLowerCase().replace(/[^a-z0-9]/g,'').slice(0,5)||'jpg';
+const path=`${S.user.id}/${Date.now()}-${Math.random().toString(36).slice(2,8)}.${ext}`;
+await q(sb.storage.from(bucket).upload(path,file,{contentType:file.type||'image/jpeg'}));return path;
+}
+function share(x){
+const url=location.origin+location.pathname+'#t-'+x.id;const m=$('#modal');
+m.innerHTML=`<div class="share" role="dialog" aria-label="${t('share')}"><div class="st"><h3>${esc(x.name)}</h3><div style="margin-top:6px">${badge(x)}</div></div><div class="qr" id="qr"></div><p class="num" style="font-size:13px;padding:0 12px;white-space:normal;overflow-wrap:anywhere">${esc(url)}</p><p class="hint" style="padding:0 18px">${t('shh')}</p><div class="btns" style="justify-content:center;padding:0 18px 18px"><button class="btn" data-copy="${esc(url)}">${t('copy')}</button><button class="btn ghost" data-close>${t('close')}</button></div></div>`;
+m.classList.add('on');
+try{new QRCode($('#qr'),{text:url,width:180,height:180,colorDark:'#1E1424',colorLight:'#FFFFFF'})}catch(_){$('#qr').textContent='QR'}
+}
+async function refreshRole(){S.role='user';if(!S.user)return;try{const p=await q(sb.from('profiles').select('role').eq('id',S.user.id).maybeSingle());S.role=p?p.role:'user'}catch(_){}}
+document.addEventListener('click',async e=>{
+if(e.target.id==='modal'){e.target.classList.remove('on');return}
+const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+try{
+if(b.id==='lang'){lang=lang==='ar'?'fr':'ar';try{localStorage.setItem('dl-lang',lang)}catch(_){}render();return}
+if('close' in d){$('#modal').classList.remove('on');return}
+if(d.copy){try{await navigator.clipboard.writeText(d.copy);toast(t('copied'))}catch(_){toast(d.copy)}return}
+if(d.share){share(S.traders.find(x=>x.id===d.share));return}
+if(d.auth){S.authMode=d.auth;render();return}
+if('logout' in d){await sb.auth.signOut();return}
+if(d.metab){S.meTab=d.metab;render();return}
+if(d.deal){if(!S.user){toast(t('needlogin'));location.hash='me';return}
+$('#dealform').innerHTML=`<form id="df" data-tr="${esc(d.deal)}" class="bar" style="margin:12px 0 0"><input id="damt" type="number" min="1" required placeholder="${t('amtq')}" aria-label="${t('amtq')}"><button class="btn" type="submit">${t('save')}</button></form>`;$('#damt').focus();return}
+if(d.star){S.star[d.star]=+d.n;const keep=($('#cm'+d.star)||{}).value||'';await render();const c=$('#cm'+d.star);if(c)c.value=keep;return}
+b.disabled=true;
+if(d.rate){await q(sb.from('reviews').insert({deal:+d.rate,author:S.user.id,trader:d.tr,stars:S.star[d.rate],comment:($('#cm'+d.rate).value||'').trim()||null}));toast(t('sent'));S.tradersAt=0;render();return}
+if('verif' in d){await q(sb.from('verifications').insert({trader:S.user.id}));toast(t('sent'));render();return}
+if(d.dst){await q(sb.from('deals').update({status:d.v}).eq('id',+d.dst));toast(t('done'));S.tradersAt=0;render();return}
+if(d.rreply){await q(sb.from('reports').update({reply:$('#rr'+d.rreply).value.trim()}).eq('id',+d.rreply));toast(t('sent'));render();return}
+if(d.rvreply){const v=$('#rv'+d.rvreply).value.trim();if(v){await q(sb.from('reviews').update({reply:v}).eq('id',+d.rvreply));toast(t('sent'))}render();return}
+if(d.av){await q(sb.from('verifications').update({status:d.v,decided_at:new Date().toISOString(),decided_by:S.user.id}).eq('id',+d.av));toast(t('done'));S.tradersAt=0;render();return}
+if(d.as){await q(sb.from('subscriptions').update({status:d.v}).eq('id',+d.as));toast(t('done'));S.tradersAt=0;render();return}
+if(d.ar){await q(sb.from('reports').update({status:d.v}).eq('id',+d.ar));toast(t('done'));S.tradersAt=0;render();return}
+if(d.grant){const base=d.pu&&new Date(d.pu)>new Date()?new Date(d.pu):new Date();base.setMonth(base.getMonth()+1);const s=`${base.getFullYear()}-${String(base.getMonth()+1).padStart(2,'0')}-${String(base.getDate()).padStart(2,'0')}`;await q(sb.from('traders').update({paid_until:s}).eq('id',d.grant));toast(t('done'));S.tradersAt=0;render();return}
+if(d.file){const w=window.open('','_blank');const r=await q(sb.storage.from(d.file).createSignedUrl(d.path,600));b.disabled=false;if(w)w.location.href=r.signedUrl;else location.href=r.signedUrl;return}
+}catch(err){b.disabled=false;fail(err)}
+});
+document.addEventListener('input',e=>{
+if(e.target.id==='q'){$('#res').innerHTML=tlist()}
+if(e.target.id==='wq'){$('#res').innerHTML=wlist(e.target.value)}
+});
+document.addEventListener('change',e=>{if(e.target.id==='p')$('#res').innerHTML=tlist()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')$('#modal').classList.remove('on')});
+document.addEventListener('submit',async e=>{
+e.preventDefault();const f=e.target,btn=f.querySelector('[type=submit]');if(btn)btn.disabled=true;
+try{
+if(f.id==='af'){const email=$('#ae').value.trim(),password=$('#ap').value;
+if(S.authMode==='up'){const r=await sb.auth.signUp({email,password,options:{emailRedirectTo:location.origin+location.pathname+'#me'}});if(r.error)throw r.error;if(!r.data.session){$('#main').innerHTML=`<div class="alert ok">${t('checkmail')}</div>`;return}}
+else{const r=await sb.auth.signInWithPassword({email,password});if(r.error)throw r.error}
+return}
+if(f.id==='df'){await q(sb.from('deals').insert({buyer:S.user.id,trader:f.dataset.tr,amount:+$('#damt').value}));toast(t('sent'));location.hash='me';S.meTab='buyer';render();return}
+if(f.id==='rf'){const n=mrNum($('#rnum').value);if(!/^\d{8}$/.test(n)){toast(t('badnum'));return}
+const files=[...$('#revf').files].slice(0,5);const ev=[];for(const fl of files)ev.push(await upload('evidence',fl));
+await q(sb.from('reports').insert({author:S.user.id,number:n,amount:+$('#ramt').value,deal_date:$('#rdate').value,facts:$('#rfacts').value.trim(),evidence:ev}));
+toast(t('sent'));S.meTab='buyer';location.hash='me';return}
+if(f.id==='tf'){const wa=mrNum($('#tw').value);if(!/^[234]\d{7}$/.test(wa)){toast(t('badnum'));return}
+const row={id:S.user.id,name:$('#tn').value.trim(),city:$('#tc').value.trim()||null,hours:$('#th').value.trim()||null,whatsapp:wa,pay:[...f.querySelectorAll('[name=tp]:checked')].map(x=>x.value),buy:$('#tb').value?+$('#tb').value:null,sell:$('#ts').value?+$('#ts').value:null};
+await q(sb.from('traders').upsert(row));toast(t('saved'));S.tradersAt=0;await refreshRole();render();return}
+if(f.id==='sf'){const path=await upload('receipts',$('#srec').files[0]);await q(sb.from('subscriptions').insert({trader:S.user.id,months:+$('#sm').value,method:$('#sme').value,receipt:path}));toast(t('sent'));render();return}
+if(f.id==='stf'){const row={fee_month:+$('#sfee').value};for(const k of Object.keys(PAY)){const v=mrNum($('#sp'+k).value);row['pay_'+k]=v||null}
+await q(sb.from('settings').update(row).eq('id',1));S.settings=null;toast(t('saved'));render();return}
+}catch(err){fail(err)}finally{if(btn)btn.disabled=false}
+});
+window.addEventListener('hashchange',()=>{scrollTo(0,0);render()});
+if(sb){sb.auth.onAuthStateChange(async(ev,session)=>{const u=session?session.user:null;const changed=(u&&u.id)!==(S.user&&S.user.id);S.user=u;if(changed||ev==='SIGNED_OUT'){await refreshRole();render()}});}
+render();
+}
+</script>
+</body>
+</html>
