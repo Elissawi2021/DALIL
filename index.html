@@ -32,7 +32,7 @@ a{color:var(--plum)}
 .logo span{font:700 13px 'Inter',sans-serif;color:var(--mut)}
 .ctl{margin-inline-start:auto;display:flex;gap:6px}
 .ctl button{min-height:40px;border:1px solid var(--line);border-radius:10px;background:var(--sf);padding:4px 10px;font-size:14px;font-weight:700;cursor:pointer}
-main{flex:1;padding:14px 0 96px}
+main{flex:1;padding:14px 0 16px}
 .tabs{position:fixed;bottom:0;inset-inline:0;z-index:6;display:flex;justify-content:center;background:var(--sf);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
 .tabs nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));width:100%;max-width:560px}
 .tabs a{padding:8px 2px 10px;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:13px;color:var(--mut);text-decoration:none;min-height:56px}
@@ -126,7 +126,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 .qr img,.qr canvas{width:180px!important;height:180px!important}
 .toast{position:fixed;bottom:84px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:12px;font-size:15px;z-index:11;max-width:calc(100% - 32px);opacity:0;transition:opacity .2s;pointer-events:none}
 .toast.on{opacity:1}
-footer{text-align:center;font-size:13px;color:var(--mut);padding:8px 0 16px}
+footer{text-align:center;font-size:13px;color:var(--mut);padding:8px 0 96px}
 </style>
 </head>
 <body>
@@ -136,7 +136,7 @@ footer{text-align:center;font-size:13px;color:var(--mut);padding:8px 0 16px}
 <div class="ctl"><button id="lang" aria-label="Langue">FR</button></div>
 </header>
 <main id="main"><p class="loading">…</p></main>
-<footer>© Dalil · kiffaa.com · v4</footer>
+<footer>© Dalil · kiffaa.com · v5</footer>
 </div></div>
 <div class="tabs"><nav id="tabs"></nav></div>
 <div class="modal" id="modal"></div>
