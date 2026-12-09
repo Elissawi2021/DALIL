@@ -170,6 +170,7 @@ const payl=a=>(a||[]).map(p=>PAY[p]?PAY[p][lang]:p);
 const toast=m=>{const e=$('#toast');e.textContent=m;e.classList.add('on');clearTimeout(toast.k);toast.k=setTimeout(()=>e.classList.remove('on'),3000)};
 const emsg=e=>e&&(e.message||e.details||e.hint||e.error_description)||(typeof e==='string'?e:JSON.stringify(e));
 const fail=e=>{console.error(e);toast(t('err')+emsg(e))};
+const withTimeout=(p,ms=25000)=>Promise.race([p,new Promise((_,j)=>setTimeout(()=>j(new Error(lang==='fr'?'Le serveur ne répond pas. Réessayez.':'الخادم لم يرد. أعد المحاولة بعد قليل.')),ms))]);
 const q=async p=>{const r=await p;if(r.error)throw r.error;return r.data};
 const first=s=>esc(String(s||'?').trim()[0]||'?');
 async function loadTraders(force){
@@ -356,8 +357,8 @@ document.addEventListener('submit',async e=>{
 e.preventDefault();const f=e.target,btn=f.querySelector('[type=submit]');if(btn)btn.disabled=true;
 try{
 if(f.id==='af'){const email=$('#ae').value.trim(),password=$('#ap').value;
-if(S.authMode==='up'){const r=await sb.auth.signUp({email,password,options:{emailRedirectTo:location.origin+location.pathname+'#me'}});if(r.error)throw r.error;if(!r.data.session){$('#main').innerHTML=`<div class="alert ok">${t('checkmail')}</div>`;return}}
-else{const r=await sb.auth.signInWithPassword({email,password});if(r.error)throw r.error}
+if(S.authMode==='up'){const r=await withTimeout(sb.auth.signUp({email,password,options:{emailRedirectTo:location.origin+location.pathname+'#me'}}));if(r.error)throw r.error;if(!r.data.session){$('#main').innerHTML=`<div class="alert ok">${t('checkmail')}</div>`;return}}
+else{const r=await withTimeout(sb.auth.signInWithPassword({email,password}));if(r.error)throw r.error}
 return}
 if(f.id==='df'){await q(sb.from('deals').insert({buyer:S.user.id,trader:f.dataset.tr,amount:+$('#damt').value}));toast(t('sent'));location.hash='me';S.meTab='buyer';render();return}
 if(f.id==='rf'){const n=mrNum($('#rnum').value);if(!/^\d{8}$/.test(n)){toast(t('badnum'));return}
@@ -373,7 +374,7 @@ await q(sb.from('settings').update(row).eq('id',1));S.settings=null;toast(t('sav
 }catch(err){fail(err)}finally{if(btn)btn.disabled=false}
 });
 window.addEventListener('hashchange',()=>{scrollTo(0,0);render()});
-if(sb){sb.auth.onAuthStateChange(async(ev,session)=>{const u=session?session.user:null;const changed=(u&&u.id)!==(S.user&&S.user.id);S.user=u;if(changed||ev==='SIGNED_OUT'){await refreshRole();render()}});}
+if(sb){sb.auth.onAuthStateChange((ev,session)=>{const u=session?session.user:null;const changed=(u&&u.id)!==(S.user&&S.user.id);S.user=u;if(changed||ev==='SIGNED_OUT'){setTimeout(async()=>{await refreshRole();render()},0)}});}
 render();
 }
 </script>
