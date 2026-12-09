@@ -136,7 +136,7 @@ footer{text-align:center;font-size:13px;color:var(--mut);padding:8px 0 96px}
 <div class="ctl"><button id="lang" aria-label="Langue">FR</button></div>
 </header>
 <main id="main"><p class="loading">…</p></main>
-<footer>© Dalil · kiffaa.com · v5</footer>
+<footer>© Dalil · kiffaa.com · v6</footer>
 </div></div>
 <div class="tabs"><nav id="tabs"></nav></div>
 <div class="modal" id="modal"></div>
@@ -334,6 +334,7 @@ if(d.metab){S.meTab=d.metab;render();return}
 if(d.deal){if(!S.user){toast(t('needlogin'));location.hash='me';return}
 $('#dealform').innerHTML=`<form id="df" data-tr="${esc(d.deal)}" class="bar" style="margin:12px 0 0"><input id="damt" type="number" min="1" required placeholder="${t('amtq')}" aria-label="${t('amtq')}"><button class="btn" type="submit">${t('save')}</button></form>`;$('#damt').focus();return}
 if(d.star){S.star[d.star]=+d.n;const keep=($('#cm'+d.star)||{}).value||'';await render();const c=$('#cm'+d.star);if(c)c.value=keep;return}
+if(b.form&&b.type==='submit')return;
 b.disabled=true;
 if(d.rate){await q(sb.from('reviews').insert({deal:+d.rate,author:S.user.id,trader:d.tr,stars:S.star[d.rate],comment:($('#cm'+d.rate).value||'').trim()||null}));toast(t('sent'));S.tradersAt=0;render();return}
 if('verif' in d){await q(sb.from('verifications').insert({trader:S.user.id}));toast(t('sent'));render();return}
