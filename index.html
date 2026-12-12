@@ -158,7 +158,7 @@ footer{text-align:center;font-size:13px;color:var(--mut);padding:8px 0 96px}
 <div class="ctl"><button id="lang" aria-label="Langue">FR</button></div>
 </header>
 <main id="main"><p class="loading">…</p></main>
-<footer>© Dalil · kiffaa.com · v11</footer>
+<footer>© Dalil · kiffaa.com · v12</footer>
 </div></div>
 <div class="tabs"><nav id="tabs"></nav></div>
 <div class="modal" id="modal"></div>
@@ -420,7 +420,7 @@ if('verif' in d){$('#vbox').innerHTML=`<form id="vf" class="card" style="margin:
 if(d.dst){await q(sb.from('deals').update({status:d.v}).eq('id',+d.dst));toast(t('done'));S.tradersAt=0;render();return}
 if(d.rreply){await q(sb.from('reports').update({reply:$('#rr'+d.rreply).value.trim()}).eq('id',+d.rreply));toast(t('sent'));render();return}
 if(d.rvreply){const v=$('#rv'+d.rvreply).value.trim();if(v){await q(sb.from('reviews').update({reply:v}).eq('id',+d.rvreply));toast(t('sent'))}render();return}
-if(d.av){const vr=await q(sb.from('verifications').select('id_photo,selfie').eq('id',+d.av).single());const paths=[vr.id_photo,vr.selfie].filter(Boolean);await q(sb.from('verifications').update({status:d.v,decided_at:new Date().toISOString(),decided_by:S.user.id,id_photo:null,selfie:null}).eq('id',+d.av));if(paths.length){try{await sb.storage.from('kyc').remove(paths)}catch(_){}}toast(t('done'));S.tradersAt=0;await refreshRole();render();return}
+if(d.av){let paths=[];const vr=await sb.from('verifications').select('id_photo,selfie').eq('id',+d.av).single();const kyc=!vr.error;if(kyc)paths=[vr.data.id_photo,vr.data.selfie].filter(Boolean);const upd={status:d.v,decided_at:new Date().toISOString(),decided_by:S.user.id};if(kyc){upd.id_photo=null;upd.selfie=null}await q(sb.from('verifications').update(upd).eq('id',+d.av));if(paths.length){try{await sb.storage.from('kyc').remove(paths)}catch(_){}}toast(t('done'));S.tradersAt=0;await refreshRole();render();return}
 if(d.as){await q(sb.from('subscriptions').update({status:d.v}).eq('id',+d.as));toast(t('done'));S.tradersAt=0;await refreshRole();render();return}
 if(d.ar){await q(sb.from('reports').update({status:d.v}).eq('id',+d.ar));toast(t('done'));S.tradersAt=0;await refreshRole();render();return}
 if(d.grant){const base=d.pu&&new Date(d.pu)>new Date()?new Date(d.pu):new Date();base.setMonth(base.getMonth()+1);const s=`${base.getFullYear()}-${String(base.getMonth()+1).padStart(2,'0')}-${String(base.getDate()).padStart(2,'0')}`;await q(sb.from('traders').update({paid_until:s}).eq('id',d.grant));toast(t('done'));S.tradersAt=0;render();return}
